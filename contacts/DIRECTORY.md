@@ -4,7 +4,7 @@
 
 ### HR Analyst
 
-[Nora Patel](contacts/hr/nora-patel.md)
+[Nora Patel](/contacts/hr/nora-patel.md)
 
 ## Information Technology
 
@@ -12,12 +12,12 @@
 
 ### IT Manager
 
-[Jack Martin](contacts/it/jack-martin.md)
+[Jack Martin](/contacts/it/jack-martin.md)
 
 ### IT Supervisor
 
-[Alex Miller](contacts/it/alex-miller.md)
+[Alex Miller](/contacts/it/alex-miller.md)
 
 ### Platform / DevOps Engineer
 
-[Chris Talavera](contacts/it/chris-talavera.md)
+[Chris Talavera](/contacts/it/chris-talavera.md)
