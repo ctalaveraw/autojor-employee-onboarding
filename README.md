@@ -25,5 +25,5 @@ This is meant for both the HR and IT teams to streamline and standardize intakin
 
 ### Nora Patel
 
-- Role: HR Specialist
+- Role: HR Analyst
 - Involvement: Main POC for Human Resources when onboarding a new Autojor employee.
