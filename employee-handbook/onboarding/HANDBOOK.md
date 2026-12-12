@@ -3,11 +3,29 @@
 
 ## Getting Started
 
-Once new hires are officially a member of Autojor's team, they will immediately get access to their own personal Orientation task tracker.
+Once new hires are officially a member of Autojor's team, they will immediately get access to their own personal onboarding task tracker.
 
 Their immediate supervisor will have access to this, to have insight into how the new employee is doing.
 
-[Onboarding Project](https://github.com/users/ctalaveraw/projects/2)
+New hires should visit the following link to the onboarding checklist template:
+
+> [Autojor IT Services - New Hire Onboarding](https://github.com/users/ctalaveraw/projects/2)
+
+Afterwards, on the top right option menu, they should select "Make a Copy", and check the "Draft issues will be copied if selected" box.
+
+The new employee should then edit the project title:
+
+> `[COPY] Autojor IT Services - New Hire Onboarding`
+
+`[COPY]` should be replaced with their full name, resulting in a new, unlinked project:
+
+> [John Doe] Autojor IT Services - New Hire Onboarding
+
+Lastly, they should set `Settings > Project Settings > Visibility` to `Private`, `Settings > Project Settings > Default Repository` to `autojor-employee-onboarding` and add their supervisor's GitHub username to the board at `Settings > Manage Access > Invite Collaborators`.
+
+The supervisor should have `Role: Admin` if they need to add additional tasks for the new employee to complete.
+
+Once this is done, they can start working on their onboarding tasks at their convenience.
 
 ## Progress Tracking
 
